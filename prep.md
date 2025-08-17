@@ -39,11 +39,11 @@ The installation script requires a stable connection and that is achieved by con
 
 Select Network->Interfaces from the menu
 
-![Luci network interfaces](https://github.com/shivajiva101/klipperwrt/blob/main/img/luci_network_interfaces.png)
+![Luci network interfaces](https://github.com/shivajiva101/klipperwrt/blob/main/img/luci_lan_interfaces.png)
 
 Edit the interface settings
 
-![Luci LAN edit](https://github.com/shivajiva101/klipperwrt/blob/main/img/luci_lan_edit.png")
+![Luci LAN edit](https://github.com/shivajiva101/klipperwrt/blob/main/img/luci_lan_edit.png)
 
 Change the lan interface from Static address to DHCP client
 
@@ -51,11 +51,11 @@ Change the lan interface from Static address to DHCP client
 
 Confirm by clicking the Switch Protocol button and then click the Save button
 
-![Switch Protocol](https://github.com/shivajiva101/klipperwrt/blob/main/img/luci_lan_switch+protocol.png)
+![Switch Protocol](https://github.com/shivajiva101/klipperwrt/blob/main/img/luci_lan_switch_protocol.png)
 
 Save the changes and then Apply unchecked - this prevents the changes being rolled back when the interface can't connect on the same IP.
 
-![Luci network interfaces](https://github.com/shivajiva101/klipperwrt/blob/main/img/ss_8.png")
+![Luci network interfaces](https://github.com/shivajiva101/klipperwrt/blob/main/img/luci_lan_apply.png)
 
 Wait 20 seconds before disconnecting from the OpenWrt wireless AP and plugging in the LAN cable. Your main router will assign the Creality box an IP address, use your main routers admin interface to find that address and make a note of it. The image below shows an address assignment when the main routers default subnet is 192.168.0.x
 
