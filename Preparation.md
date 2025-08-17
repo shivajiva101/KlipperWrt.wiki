@@ -1,5 +1,3 @@
-## Preparation
-
 **You will need:**
 
 * 8GB micro SD card - chipset limitation, larger memory capacity cards don't play nicely.
