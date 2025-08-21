@@ -1,4 +1,4 @@
-The Creality WB-01 has limited storage space so a microSD card is used to extend the file system. Make sure it's inserted before attempting this step! You can now ssh into the device with either the terminal app provided in the Luci admin interface or preferrably your favourite terminal, to offload from the device for the installation
+The Creality WB-01 has limited storage space so a microSD card is used to extend the file system. Make sure it's inserted before attempting this step! You can now SSH into the device with either the terminal app provided in the Luci admin interface or preferrably your favourite terminal, to offload from the device for the installation
 
 <img width="788" height="680" alt="terminal" src="https://github.com/user-attachments/assets/6b7f6742-e6bd-4388-8749-077a3bc73599" />
 
@@ -10,4 +10,13 @@ Not recommended but successful installation is possible
 ## Step 1 - Format microSD card
 
 KlipperWrt releases are tagged so the script changes for every release, it's important you stay on the tag for the release you are using when you copy the commands. At the point of writing the latest release is v4.2
+
+<img width="474" height="665" alt="selecttag" src="https://github.com/user-attachments/assets/8d33c729-e4ec-437d-a760-44aea8c1a1dc" />
+
+Now the instructions in the readme are in sync with the release so you can go ahead and use the first script
+
+<img width="850" height="188" alt="Screenshot_20250820_235443" src="https://github.com/user-attachments/assets/8842f0d6-f6e7-40fd-b6d5-7e47776435e7" />
+
+copy and paste the commands in to your SSH session and follow the instructions
+
 
