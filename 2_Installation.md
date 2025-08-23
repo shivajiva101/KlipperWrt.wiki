@@ -19,4 +19,19 @@ Now the instructions in the readme are in sync with the release so you can go ah
 
 copy and paste the commands in to your SSH session and follow the instructions
 
+<img width="906" height="758" alt="Screenshot_20250823_011733" src="https://github.com/user-attachments/assets/a960d01a-72a2-4387-8530-77b51e062994" />
+
+Typical output for the first script. Reboot using the command ```reboot``` and wait for the device to restart
+
+## Step 2 - Run the installation script
+
+Copy the commands for the install script
+
+<img width="1041" height="181" alt="Screenshot_20250823_013033" src="https://github.com/user-attachments/assets/cf6afa3c-e50b-4ae7-bce7-3db8da97417f" />
+
+Paste into your SSH session
+
+<img width="978" height="641" alt="Screenshot_20250823_013144" src="https://github.com/user-attachments/assets/ceeb8c38-1a33-40b4-9c7b-0cc737783e7b" />
+
+
 
