@@ -1,11 +1,6 @@
-The Creality WB-01 has limited storage space so a microSD card is used to extend the file system. Make sure it's inserted before attempting this step! You can now SSH into the device with either the terminal app provided in the Luci admin interface or preferrably your favourite terminal, to offload from the device for the installation
+The Creality WB-01 has limited storage space so a microSD card is used to extend the file system. Make sure it's inserted before attempting this step! You can now SSH into the device with a terminal app, to offload as much as possible from the device for the actual installation
 
 <img width="788" height="680" alt="terminal" src="https://github.com/user-attachments/assets/6b7f6742-e6bd-4388-8749-077a3bc73599" />
-
-
-Not recommended but successful installation is possible
-
-<img width="961" height="616" alt="luci_ttyd" src="https://github.com/user-attachments/assets/7411ff75-8699-47ac-abd5-da595f3fe327" />
 
 ## Step 1 - Format microSD card
 
@@ -17,7 +12,7 @@ Now the instructions in the readme are in sync with the release so you can go ah
 
 <img width="850" height="188" alt="Screenshot_20250820_235443" src="https://github.com/user-attachments/assets/8842f0d6-f6e7-40fd-b6d5-7e47776435e7" />
 
-copy and paste the commands in to your SSH session and follow the instructions
+copy and paste the commands from the correctly tagged readme automatic installation section to your SSH session and follow the instructions
 
 <img width="906" height="758" alt="Screenshot_20250823_011733" src="https://github.com/user-attachments/assets/a960d01a-72a2-4387-8530-77b51e062994" />
 
@@ -25,7 +20,7 @@ Typical output for the first script. Reboot using the command ```reboot``` and w
 
 ## Step 2 - Run the installation script
 
-Copy the commands for the install script
+Log back in via SSH and copy the commands for the install script from the readme Automatic installation section
 
 <img width="1041" height="181" alt="Screenshot_20250823_013033" src="https://github.com/user-attachments/assets/cf6afa3c-e50b-4ae7-bce7-3db8da97417f" />
 
@@ -33,5 +28,8 @@ Paste into your SSH session
 
 <img width="978" height="641" alt="Screenshot_20250823_013144" src="https://github.com/user-attachments/assets/ceeb8c38-1a33-40b4-9c7b-0cc737783e7b" />
 
+You will be asked to confirm the box has a stable internet connection upon which it will create a new swapfile on the /overlay and proceed to update and install dependencies for Klipper & Moonraker before installing those applications. At that point it will ask which client interface to install.
 
+<img width="328" height="248" alt="Screenshot_20250824_023444" src="https://github.com/user-attachments/assets/60b82e7c-96b0-4d4b-b4ec-71da7ba0499b" />
 
+Installation will proceed with the chosen client before adding zeroconf, webcam streaming and log rotation, finally the second script will ask you to reboot. Give it a few minutes and login via a browser with either http://openwrt.local or the boxes assigned IP address
