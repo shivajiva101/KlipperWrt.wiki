@@ -15,15 +15,14 @@ with those requirements met, the first step is to get the klipperwrt [firmware](
 
 The newly flashed firmware has wifi enabled by default and uses a static address to create a wifi access point called OpenWRT that you will use to connect initially so you can modify the configuration to suit your needs. First step is to connect to the wireless access point OpenWRT
 
-![AP Login](https://github.com/shivajiva101/klipperwrt/blob/main/img/ap_login.png)
+<img width="438" height="146" alt="Screenshot_20250830_001551" src="https://github.com/user-attachments/assets/9166335c-4179-4591-8831-fdb8db749230" />
 
-
-Check the connections default gateway address is correct
+Once connected you can check the connections default gateway address is correctly set to 192.168.1.1
 
 ![AP Connection](https://github.com/shivajiva101/klipperwrt/blob/main/img/ap_connection.png)
 
 
-Now you should be able to access the Luci interface in your web browser with the gateway address and the correct port. ``` 192.168.1.1:81``` Admin for the device is on http port 81 intentionally so it doesn't clash with the klipper interface you choose. The login password is blank so you can click & continue, remember to keep in mind this must be set at some point for network security!
+Now you should be able to access the Luci interface in your web browser with the gateway address on port 81 ``` 192.168.1.1:81``` Admin for the device is on http port 81 intentionally so it doesn't clash with your chosen klipper interface. The login password is blank so you can click & continue, remember to keep in mind this must be set at some point for network security!
 
 ![Luci AP login](https://github.com/shivajiva101/klipperwrt/blob/main/img/luci_login_ap.png)
 
@@ -33,7 +32,7 @@ You should see the status page
 
 ## Step 3 - Modifying the LAN interface to DHCP client:
 
-The installation script requires a stable connection and that is achieved by connecting the lan interface to your main router so it can download the assets from the internet.
+The installation script requires a stable connection, that is achieved by connecting the lan interface to your main router so it can access the assets on the internet.
 
 Select Network->Interfaces from the menu
 
@@ -113,3 +112,5 @@ Now save & apply to make the connection
 Here's the connection up and running
 
 ![Luci wireless connected](https://github.com/shivajiva101/klipperwrt/blob/main/img/luci_wireless_connected.png)
+
+At this point you are ready to follow the installation instructions
