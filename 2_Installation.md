@@ -12,7 +12,7 @@ Now the instructions in the readme are in sync with the release so you can go ah
 
 <img width="850" height="188" alt="Screenshot_20250820_235443" src="https://github.com/user-attachments/assets/8842f0d6-f6e7-40fd-b6d5-7e47776435e7" />
 
-copy and paste the commands from the correctly tagged readme automatic installation section to your SSH session and follow the instructions
+Copy and paste the commands from the correctly tagged readme automatic installation section to your SSH session and follow the instructions
 
 <img width="906" height="758" alt="Screenshot_20250823_011733" src="https://github.com/user-attachments/assets/a960d01a-72a2-4387-8530-77b51e062994" />
 
@@ -20,7 +20,7 @@ Typical output for the first script. Reboot using the command ```reboot``` and w
 
 ## Step 2 - Run the installation script
 
-Log back in via SSH and copy the commands for the install script from the readme Automatic installation section
+Log back in via SSH in a terminal and copy the commands for the install script from the readme Automatic Installation section
 
 <img width="1041" height="181" alt="Screenshot_20250823_013033" src="https://github.com/user-attachments/assets/cf6afa3c-e50b-4ae7-bce7-3db8da97417f" />
 
