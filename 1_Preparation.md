@@ -112,4 +112,4 @@ Here's the connection up and running.
 
 ![Luci wireless connected](https://github.com/shivajiva101/klipperwrt/blob/main/img/luci_wireless_connected.png)
 
-At this point you are ready to continue following the installation instructions by running the second script
+At this point you are ready to follow the installation instructions.
