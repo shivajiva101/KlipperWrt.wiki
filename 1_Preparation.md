@@ -1,4 +1,4 @@
-**You will need:**
+**Things you will need:**
 
 * 8GB micro SD card - chipset limitation, larger memory capacity cards don't play nicely.
 * 5V PSU(& USB lead) - **IMPORTANT!** should be capable of supplying at least 3.5A (17W).
