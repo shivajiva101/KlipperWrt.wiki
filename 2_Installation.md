@@ -33,3 +33,7 @@ You will be asked to confirm the box has a stable internet connection upon which
 <img width="328" height="248" alt="Screenshot_20250824_023444" src="https://github.com/user-attachments/assets/60b82e7c-96b0-4d4b-b4ec-71da7ba0499b" />
 
 Installation will proceed with the chosen client before adding zeroconf, webcam streaming and log rotation, finally the second script will ask you to reboot. Give it a few minutes and login via a browser with either http://openwrt.local or the boxes assigned IP address
+
+<img width="912" height="439" alt="Screenshot_20250902_010433" src="https://github.com/user-attachments/assets/ee42bf05-d197-44c3-96cb-3568d3dcf6e4" />
+
+Now you just need to copy a printer.cfg from klipper that matches your printer or download it from your printer manufacturer.
