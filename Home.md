@@ -1,11 +1,10 @@
-# Welcome to the KlipperWrt wiki! (WIP)
+# Welcome to the KlipperWrt wiki
 
-The basis of this project revolves around the initial work [figgyc](https://github.com/figgyC) put in to add the device to OpenWrt. [Ihrapsa](https://github.com/ihrapsa) created a push request based on figgyc's work to the OpenWRT opensource project for the Creality WB-01 device and progressed work on getting OctoPrint running on the device, this resulted in the creation of [OctoWRT](https://github.com/ihrapsa/OctoWrt). Disappointing results due to the devices limited capabilities spurred Ihrapsa on to create [KlipperWRT](https://github.com/ihrapsa/KlipperWrt) as a more viable option for the device. After two more attempts to get a push request for the device merged [chepo92](https://github.com/chepo92) was successful, resulting in this [push request](https://github.com/openwrt/openwrt/pull/19686) being merged on 24/8/2025.   
+The basis of this project revolves around the initial work [figgyc](https://github.com/figgyC) put in to add the device to OpenWrt. [Ihrapsa](https://github.com/ihrapsa) created a push request based on figgyc's work to the OpenWRT opensource project for the Creality WB-01 device and progressed work on getting OctoPrint running on the device, this resulted in the creation of [OctoWRT](https://github.com/ihrapsa/OctoWrt). Disappointing results due to the devices limited capabilities spurred Ihrapsa on to create [KlipperWRT](https://github.com/ihrapsa/KlipperWrt) as a more viable option for the device. After two more attempts to get a push request for the device merged [chepo92](https://github.com/chepo92) was successful, resulting in this [push request](https://github.com/openwrt/openwrt/pull/19686) being merged on 24/8/2025.
+
+The project brings together the resources required to run Klipper on the Creality WB-01 using OpenWrt as the OS. 
 
 ## More Info
-
-<details>
-  <summary>(Click to expand!)</summary>
 
 #### What is the Creality [Wi-Fi Box](https://www.creality.com/goods-detail/creality-box-3d-printer)?
 
@@ -16,7 +15,7 @@ The basis of this project revolves around the initial work [figgyc](https://gith
 
 	Sounded like a good idea. Unfortunately, the unpolished idea was not very well received by the public. Creality recently (July 2021) added **Cura integration** and **custom gcode upload**. Webcam support finally got released but it seems to only work with their new **proprietary webcam**. Everything is still **cloud based** and you **can't use it offline**. This raised a lot of concerns in terms of privacy and transparency. Putting all your trust in a company is not necessarily the best idea and although they seemed to have improved the app and user experience the full control is not in the user's hands yet.
 
-	It's hard to please everybody when creating a product/service but actually listening to the public's feedback is a good start. People need privacy, full control and reliability to actually consider using the product over the alternatives. **Klipper** and it's UI clients come as **open source** and **100% transparent** alternatives to remote printing.
+	It's hard to please everybody when creating a product/service but actually listening to the public's feedback is a good start. People need privacy, full control and reliability to actually consider using the product over the alternatives. **Klipper** and it's UI clients come as **open source** and **100% transparent** alternatives for remote printing.
 
  <details>
    <summary>Specifications (Click to expand!)</summary>
